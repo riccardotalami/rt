@@ -31,11 +31,9 @@ function Home() {
             </div>
             <div className="Home_Sections">
                 <div className="individual_home_section">
-                    <p className='home_sentences'>Riccardo Talami, PhD, MSc, BArch is a <b> Research Project Manager</b> and <b>Research Scientist</b> at the <b>Nanyang Technological University, Singapore (NTU)</b> - Energy Research Institute (ERI@N) where he manages the research initiatives of the Sustainable Built Environment program.</p>
-                    <p className='home_sentences'>Riccardo specializes in:</p>
-                    <p className='home_sentences'>1)<b>DIGITAL TRANSFORMATION:</b>: developing scalable data-driven methods, workflows, frameworks, software and tools that automate <b> performance-based building and urban optimization processes.</b></p>
-                    <p className='home_sentences'>2)<b>TECHNOLOGICAL TRANSFORMATION:</b>: developing technologies and products that accelerate the shift to <b>passive cooling and smart built environments</b>.</p>
-                    <p className='home_sentences'>His work empowers building and urban stakeholders to shape sustainable, comfortable, smart, efficient, flexible, and climate-resilient built environments and tackles the challenges of complex built environments at multiple scales: human/individual, room, building, district, and city scale.</p>
+                    <p className='home_sentences'>Riccardo Talami, PhD, MSc, BArch is a <b> Research Project Investigator</b> and <b>Research Fellow</b> at the <b>Nanyang Technological University, Singapore (NTU)</b> where he manages the research initiatives of the Sustainable Built Environment program.</p>
+                    <p className='home_sentences'>With an interdisciplinary background at the intersection of <b>building and urban science, computing, and environmental science,</b> his research contributes to shaping a sustainable, comfortable, smart, efficient, adaptive, and climate-resilient built environment.</p>
+                    <p className='home_sentences'>By integrating <b>computational and algorithmic thinking </b> with <b> multi-scale physics-informed modelling and simulation, powered by AI </b>, he aims to tackle the challenges of built environment at multiple scales: human/individual, room, building, district, and city.</p>
         
 
                     <div className="links">
