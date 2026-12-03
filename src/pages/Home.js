@@ -20,20 +20,20 @@ function Home() {
                 <div>
                     <h1>Riccardo Talami, PhD</h1>
                     <div className='interests'>
-                        <p>Building Science</p>
-                        <p>Building Engineering</p>
+                        <p>Building and Urban Science</p>
                         <p>Building and Urban Performance Simulation</p>
                         <p>Building and Urban Optimization</p>
                         <p>Sustainable and Integrated Building and Urban Design</p>
-                        <p>Building Technology</p>
+                        <p>Building and Urban Technology</p>
                     </div>
                 </div>
             </div>
             <div className="Home_Sections">
                 <div className="individual_home_section">
-                    <p className='home_sentences'>Riccardo Talami, PhD, MSc, BArch is a <b> Research Project Investigator</b> and <b>Research Fellow</b> at the <b>Nanyang Technological University, Singapore (NTU)</b> where he manages the research initiatives of the Sustainable Built Environment program.</p>
+                    <p className='home_sentences'><b>AI + DESIGN + COMPUTING + TECHNOLOGY for BUILT ENVIRONMENT</b></p>
+                    <p className='home_sentences'>Riccardo Talami, PhD, MSc, BArch is a <b> Research Project Investigator</b> and <b>Research Fellow</b> at the <b>Nanyang Technological University, Singapore (NTU)</b> where he manages a $4 M portoflio of research related to the Sustainable Built Environment program.</p>
                     <p className='home_sentences'>With an interdisciplinary background at the intersection of <b>building and urban science, computing, and environmental science,</b> his research contributes to shaping a sustainable, comfortable, smart, efficient, adaptive, and climate-resilient built environment.</p>
-                    <p className='home_sentences'>By integrating <b>computational and algorithmic thinking </b> with <b> multi-scale physics-informed modelling and simulation, powered by AI </b>, he aims to tackle the challenges of built environment at multiple scales: human/individual, room, building, district, and city.</p>
+                    <p className='home_sentences'>By integrating <b>computational and algorithmic thinking </b> with <b> multi-scale physics-informed modelling and simulation, powered by AI </b>, Riccardo aims to tackle the challenges of built environment at multiple scales: human/individual, room, building, district, and city.</p>
         
 
                     <div className="links">
