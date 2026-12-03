@@ -15,14 +15,15 @@ function About() {
                     <p className='intro_paragraph'>Welcome! I am <b>Riccardo Talami, PhD,</b> a Research Project Investigator and Research Fellow at the <b>Nanyang Technological University, Singapore (NTU)</b></p>
                     <p className='intro_paragraph'>My research lies at the intersection of <b>Building and Urban Science</b>, <b>Computational Science</b>, and <b>Environmental Science</b></p>
                     <p className='intro_paragraph'>My main research areas include <b>Performance-based Building and Urban Design</b>, <b>Building Performance Simulation and Optimization</b>, and <b>Sustainable and Integrated Building Design.</b></p>
-                    <p className='intro_paragraph'>My research outcomes are mainly based on original research conducted via <b>computer simulations, laboratory and field studies.</b> </p>
+                    <p className='intro_paragraph'>My research outcomes are based on original research conducted via <b>computer simulations, laboratory and field studies.</b> </p>
                     <p className='intro_paragraph'>The aim of my research is to <b>empower building and urban stakeholders</b> to shape sustainable, comfortable, smart, efficient, flexible, and climate-resilient built environments.</p>
                     <p className='intro_paragraph'>I hold a Ph.D. in Architectural Engineering/Building Science from Loughborough University (UK), a Master of Science (M.Sc.) in Sustainable Building Design, and a Bachelor of Architecture from the University IUAV of Venice, Italy. </p>
-                    <p className='intro_paragraph'>This website is a space where I share my work, research insights, and resources. Whether you are an academic, professional, or enthusiast, I invite you to explore and join the conversation on shaping the future of built environments. </p>
+                    <p className='intro_paragraph'>This website is a space where I share my work, research insights, and resources. Whether you are an academic, professional, or enthusiast, I invite you to explore and join the conversation on shaping the future of our built environment. </p>
                 </div>
                 <div className="individual_about_section">
-                    <h3>Interests</h3>
+                    <h3> Research interests</h3>
                     <ul>
+                     <p className='intro_paragraph'><b>Physics-informed (Design + AI + Computing)</b></p>   
                         <li>Sustainable and Integrated Building Design</li>
                         <li>Performance-based Building and Urban Design</li>
                         <li>Building Performance Simulation and Optimization</li>
