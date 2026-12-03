@@ -13,40 +13,39 @@ function About() {
                 <div className="individual_about_section">
                     <h3>Intro</h3>
                     <p className='intro_paragraph'>Welcome! I am <b>Riccardo Talami, PhD,</b> a Research Project Investigator and Research Fellow at the <b>Nanyang Technological University, Singapore (NTU)</b></p>
-                    <p className='intro_paragraph'>My research lies at the intersection of <b>Building and Urban Science</b>, <b>Computational Science</b>, and <b>Environmental Science</b></p>
-                    <p className='intro_paragraph'>My main research areas include <b>Performance-based Building and Urban Design</b>, <b>Building Performance Simulation and Optimization</b>, and <b>Sustainable and Integrated Building Design.</b></p>
+                    <p className='intro_paragraph'>I hold a Ph.D. in Architecture, Building and Civil Engineering from Loughborough University (United Kingdom), a Master of Science (M.Sc.) in Sustainable Buildings with a thesis developed at UC Berkeley (U.S.A), and a Bachelor of Architecture from the University IUAV of Venice (Italy). </p>
+                    <p className='intro_paragraph'>My research lies at the intersection of <b>Building and Urban Science</b>, <b>Computing</b>, and <b>Environmental Science</b></p>
+                    <p className='intro_paragraph'>My main research is centred on <b>data-driven, physics-informed computational building and urban intelligence and informatics.</b></p>
                     <p className='intro_paragraph'>My research outcomes are based on original research conducted via <b>computer simulations, laboratory and field studies.</b> </p>
-                    <p className='intro_paragraph'>The aim of my research is to <b>empower building and urban stakeholders</b> to shape sustainable, comfortable, smart, efficient, flexible, and climate-resilient built environments.</p>
-                    <p className='intro_paragraph'>I hold a Ph.D. in Architectural Engineering/Building Science from Loughborough University (UK), a Master of Science (M.Sc.) in Sustainable Building Design, and a Bachelor of Architecture from the University IUAV of Venice, Italy. </p>
+                    
                     <p className='intro_paragraph'>This website is a space where I share my work, research insights, and resources. Whether you are an academic, professional, or enthusiast, I invite you to explore and join the conversation on shaping the future of our built environment. </p>
                 </div>
                 <div className="individual_about_section">
                     <h3> Research interests</h3>
                     <ul>
                      <p className='intro_paragraph'><b>Physics-informed (Design + AI + Computing)</b></p>   
-                        <li>Sustainable and Integrated Building Design</li>
-                        <li>Performance-based Building and Urban Design</li>
-                        <li>Building Performance Simulation and Optimization</li>
-                        <li>Computational Design</li>
-                        <li>Artificial Intelligence</li>
-                        <li>Numerical Optimization</li>
-                        <li>Early-design Exploration</li>
-                        <li>Multi-criteria Decision Making</li>
-                        <li>Design Uncertainty and Robustness Analysis</li>
-                        <li>Smart Built Environments</li>
-                        <li>HVAC Systems Design and Controls</li>
-                        <li>Daylighting</li>
-                        <li>Indoor Environmental Quality</li>
+                        <li>Building and Urban Performance Modelling and Simulation</li>
+                        <li>Computational Building and Urban Intelligence</li>
+                        <li>Building and Urban Optimization</li>
+                        <li>Building and Urban Informatics</li>
+                        <li>Built Environment Analytics, Decision-making and Knowledge Generation</li>
+                        <li>Building and Urban Uncertainty and Resilience</li>
+
+                    <p className='intro_paragraph'><b>Sustainable and (Design + AI + Technology)</b></p>  
+                        <li>Passive Design Strategies and technologies</li>
+                        <li>Smart and Circular Built Environment and sensing technologies</li>
+                        <li>Urban Microclimate</li>
                     </ul>
 
 
                 </div>
 
                 <div className="individual_about_section">
-                    <h3>Memberships</h3>
+                    <h3>Associations and Memberships</h3>
                     <ul>
-                        <li>IBPSA-Singapore Committee Member - Electronic Communications</li>
+                        <li>IBPSA-Singapore Committee Member for Electronic Communications</li>
                         <li>Professional Committee for International Building Performance Simulation Association (IBPSA-Singapore)</li>
+                        <li>Student Member for International Building Performance Simulation Association (IBPSA-United Kingdom)</li>
                     </ul>
                 </div>
 
@@ -63,10 +62,11 @@ function About() {
                     <p>Software and Technical</p>
                     <ul>
                         <li>Energy Analysis: <span className="focus">Energy Plus (Conventional, Design Builder and Open Studio Interfaces), ArchSim and Honeybee plug-ins for Grasshopper</span></li>
+                        <li>Environmental, Macro-and-Micro-climate Analysis: <span className="focus">ENVI-met</span></li>
                         <li>Energy Certification: <span className="focus">Master Clima 11300</span></li>
                         <li>Solar and Environmental Analysis: <span className="focus">Ecotect, Climate Consultant</span></li>
                         <li>Daylight Analysis: <span className="focus">Radiance (DIVA and Ladybug interfaces)</span></li>
-                        <li>Parametric Modeling: <span className="focus">Rhinoceros/Grasshopper</span></li>
+                        <li>Parametric Modeling: <span className="focus">Rhinoceros/Grasshopper, Dynamo</span></li>
                         <li>Statistics and Data Science: <span className="focus">R</span></li>
                         <li>Programming: <span className="focus">Python, Java</span></li>
                         <li>Environmental Sensors: <span className="focus">HOBO products, DustTrak™ DRX Aerosol Monitor 8534, XL2 Audio and Acoustic Analyzer, VelociCalc Multi-Function Ventilation Meter 9565, RAE Systems ppbRAE 3000+ Portable Handheld VOC Monitor, Testo Luxmeter</span></li>

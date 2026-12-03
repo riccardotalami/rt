@@ -12,6 +12,9 @@ function Directions() {
                 <h1>Directions</h1>
             </div>
             <div className="Directions_Sections">
+                <p className='text'>1) DIGITAL TRANSFORMATION: developing scalable data-driven methods, workflows, frameworks, software and tools that <b>automate physics-informed building and urban computational processes</b>.</p>
+                <p className='text'>2) TECHNOLOGICAL TRANSFORMATION: developing technologies and products that <b>accelerate the transition to sustainable, circular and smart built environment</b>.</p>
+                
                 <p className='text'>I am reimagining the design process by breaking traditional silos between disciplines and fostering <b>true interdisciplinary collaboration</b>. My research aims to empower built environment stakeholders and decision-makers—architects, engineers, urban planners, facilities managers, and government agencies—with <b>cross-scale computational methods, workflows, and tools</b>.</p>
                 <img src={Design_process} />
                 <p className='text'>At the core of my research, I am envisioning a <b>dynamic, adaptive, and iterative design process</b>. Through this process, I aim to transform how design alternatives are generated, explored, evaluated and selected:</p>
